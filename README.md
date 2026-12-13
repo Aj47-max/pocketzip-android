@@ -2,6 +2,7 @@
 
 **PocketZip** is a lightweight, privacy-friendly, open-source Android app for extracting `.zip` archives and compressing files or folders into `.zip` files.
 
+[![Android CI](https://github.com/Aj47-max/pocketzip-android/actions/workflows/android-ci.yml/badge.svg)](https://github.com/Aj47-max/pocketzip-android/actions/workflows/android-ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 ## Features
